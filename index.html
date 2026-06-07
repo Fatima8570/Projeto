@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho Individual - Fátima Dungula</title>
+    <link rel="stylesheet" href="style.css">
+
+    
+    
+    
+
+    <!-- 2. MathJax para fórmulas matemáticas -->
+    <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>O Meu Projecto de HTML</h1>
+        <p>Disciplina: Computadores no Ensino </p>
+    </header>
+<header>
+    
+    <table><tr= style="text-align: right;"><th= style="text-align: right;"><a href="#eu"><button>sobre mim</button></a></th> <th= style="text-align: right;"><a href="#contacto"><button>contacte-nos</button></a></th></tr> </table>
+</header>
+    <section>
+        <h2>Sobre o Trabalho</h2>
+        <p>Este site foi desenvolvido para demonstrar competências em estruturação HTML, estilização em CSS, habilidades em JavaScript e hospedagem via GitHub Pages.</p>
+         <!-- Exemplo de LaTeX -->
+        <h3>Soma de n termos de uma progressão aritméica</h3>
+        <p>Abaixo temos a Soma de n termos de uma progressão aritmética:</p>
+        <p>\[\ S_n = \frac{(a_1 + a_n).n}{2}\]</p>
+    </section>
+    <section>
+        <h2>Sobre mim</h2>
+       <h1 id="eu"></h1> <p>Fátima é uma pessoa curiosa, determinada e cheia de energia. Tem um jeito acolhedor que faz as pessoas se sentirem à vontade rapidamente. Gosta de aprender coisas novas, valoriza a família e os amigos e raramente desiste de um objetivo quando decide alcançá-lo. É conhecida pelo seu senso de humor, pela criatividade na resolução de problemas e pela capacidade de encontrar algo positivo mesmo em situações difíceis. Sonha grande, mas também aprecia os pequenos momentos do dia a dia.</p>
+       
+    </section>
+
+    <section style="text-align: center;">
+        <h2>Informações do Estudante</h2>
+        <button id="btnEquipa" class="btn-equipa">Ver dados</button>    
+    </section>
+ 
+
+    <!-- Estrutura da Janela Modal -->
+    <div id="modalEquipa" class="modal">
+        <div class="modal-content">
+            <span id="fecharModal" style="float:right; cursor:pointer; font-weight:bold;">&times;</span>
+            <h2>Dados do Autor</h2>
+            <p>Nome: Fátima Matias Dungula</p>
+            <p>Curso: Ensino da Matemática</p>
+            <p>Ano: 4º Ano</p>
+        </div>
+    </div>
+
+     <!-- 3. Ligação ao ficheiro JavaScript -->
+    <script src="java.js" defer></script>
+
+       <footer>
+       <p> email:<a href="mailto:fatimadungula42@gmail.com">fatimadungula42@gmail.com</a>
+    </p>
+<h1 id="contacto"></h1>
+    <p>
+        Contact:<a href="tel:+244927550578">+244 927 550 578</a>
+    </p><p>©Angola</p></footer>
+</body>
+</html>

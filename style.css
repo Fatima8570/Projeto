@@ -1,0 +1,8 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 20px; background-color: #f4f4f9; }
+ header { background: #c7ba0b; color: white; padding: 1rem; text-align: center; border-radius: 8px; }
+section { background: white; padding: 20px; margin-top: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+ footer{ background: rgba(0, 0, 0, 0.568); padding: 20px;color: #ffffff;; margin-top: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.modal { display: none; position: fixed; z-index: 1; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); }
+ .modal-content { background-color: white; margin: 15% auto; padding: 20px; width: 50%; border-radius: 10px; text-align: center; }
+ .btn-equipa { background: #e0cb0f; color: white; padding: 10px 20px; border: none; cursor: pointer; border-radius: 5px; }
+  
